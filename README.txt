@@ -1,0 +1,1 @@
+Lider Drone Servis v1. Supabase bağlı PWA. GitHub Pages'e yüklenip iPhone Safari'de Ana Ekrana Ekle ile uygulama olarak kullanılabilir.

@@ -1,0 +1,1 @@
+window.LIDER_DRONE_CONFIG={SUPABASE_URL:"https://lqwzamkqiqyxhbleaptp.supabase.co",SUPABASE_PUBLISHABLE_KEY:"sb_publishable_6a7jvfLZX8zDjDa421lC9w_VY3FvnLM",STORAGE_BUCKET:"lider-drone-images"};
